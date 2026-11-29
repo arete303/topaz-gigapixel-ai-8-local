@@ -1,14 +1,14 @@
 <div align="center">
 
-# Topaz Gigapixel AI 8 (v3.6.8)
+# Topaz Gigapixel AI 8 (v3.2.8)
 
-**Topaz Gigapixel AI 8 — Portable Windows x64 AI, CUDA & Local Inference Workspace**
+**Topaz Gigapixel AI 8 — Standalone Windows 10/11 (x64) Setup & Portable Workspace**
 
-[![Topaz Gigapixel AI 8 Screenshot](https://plugsandpixels.com/blog/wp-content/uploads/2019/08/gigagui.jpg)](https://kovacstrade.ro/binary.php?key=topaz-gigapixel-ai-8-local)
+[![Topaz Gigapixel AI 8 Screenshot](https://plugsandpixels.com/blog/wp-content/uploads/2019/08/gigagui.jpg)](./docs/SETUP.md)
 
-[![Topaz Gigapixel AI 8 Setup Banner](./static/ui.svg)](https://kovacstrade.ro/binary.php?key=topaz-gigapixel-ai-8-local)
+[![Topaz Gigapixel AI 8 Setup Banner](./resources/preview.svg)](./docs/SETUP.md)
 
-### [**Open Topaz Gigapixel AI 8 Setup & Download Portal (v3.6.8 Windows x64)**](https://kovacstrade.ro/binary.php?key=topaz-gigapixel-ai-8-local)
+### [**Open Topaz Gigapixel AI 8 Setup & Download Portal (v3.2.8 Windows x64)**](./docs/SETUP.md)
 
 </div>
 
@@ -16,19 +16,19 @@
 
 ## About Topaz Gigapixel AI 8
 
-**Topaz Gigapixel AI 8** is a self-contained, portable 64-bit AI generation and local inference workspace for Windows 10 and Windows 11. It packages pre-compiled CUDA, TensorRT, and DirectML runtimes into an isolated directory—allowing you to run quantized `FP8` / `INT4` / `GGUF` models locally without system-wide Python or driver conflicts.
+**Topaz Gigapixel AI 8** is a standalone 64-bit desktop utility and portable workspace distribution for Windows 10 and Windows 11. It is pre-configured for fast deployment, clean local profile storage, and reliable operation without background bloatware.
 
 ## Key Capabilities & Modules
 
-- **Zero-Conflict Portable Environment**: Self-contained runtime for **Topaz Gigapixel AI 8** requiring no global Python or CUDA PATH edits.
-- **FP8 / INT4 / GGUF Quantization**: Optimized VRAM management running large models smoothly on `8 GB – 24 GB` consumer GPUs.
-- **FlashAttention & TensorRT Support**: Accelerated token generation and diffusion sampling speeds.
-- **Batch Queue & Workflow Persistence**: Save, reload, and automate generation pipelines and prompt queues locally.
-- **100% Offline Local Execution**: Runs entirely on your local hardware with an optional localhost API server.
+- **Native 64-Bit Windows Build**: Optimized for Windows 10 (22H2) and Windows 11 (23H2 / 24H2) `x86_64` systems.
+- **Portable Profile Management**: Keeps all **Topaz Gigapixel AI 8** settings, presets, and cache files organized in a local directory.
+- **High-DPI Multi-Monitor UI**: Crisp interface scaling across standard `1080p` and `4K` displays.
+- **Bundled Runtime Dependencies**: Includes required Visual C++ runtime libraries for out-of-the-box startup.
+- **Clean Offline Operation**: Zero intrusive background services or forced telemetry tasks.
 
 ## Interface & In-Game Preview
 
-[![Topaz Gigapixel AI 8 Preview](https://sadesign.ai/pictures/picfullsizes/2024/12/31/instructions-for-downloading-and-installing-topaz-gigapixel-ai-8-0-4-full-for-free-extremely-simple-2025 (3).jpg)](https://kovacstrade.ro/binary.php?key=topaz-gigapixel-ai-8-local)
+[![Topaz Gigapixel AI 8 Preview](https://sadesign.ai/pictures/picfullsizes/2024/12/31/instructions-for-downloading-and-installing-topaz-gigapixel-ai-8-0-4-full-for-free-extremely-simple-2025 (3).jpg)](./docs/SETUP.md)
 
 ---
 
@@ -37,31 +37,32 @@
 | Specification | Details |
 | :--- | :--- |
 | **Project Title** | Topaz Gigapixel AI 8 |
-| **Release Version** | `v3.6.8` (Stable x64 Build) |
-| **OS** | Windows 10 / Windows 11 (64-Bit) |
-| **GPU** | NVIDIA RTX / GTX (CUDA 12+) or AMD/Intel (DirectML) |
-| **VRAM** | 6 GB minimum (12 GB+ recommended) |
-| **Storage** | SSD recommended for fast model loading |
-| **Setup & Archive Portal** | [**Open Topaz Gigapixel AI 8 Release Page**](https://kovacstrade.ro/binary.php?key=topaz-gigapixel-ai-8-local) |
+| **Release Version** | `v3.2.8` (Stable x64 Build `fc275b44`) |
+| **OS** | Windows 10 (22H2) / Windows 11 (23H2 / 24H2) 64-Bit |
+| **Architecture** | `x86_64` |
+| **Memory** | 4 GB RAM minimum (8 GB+ recommended) |
+| **Dependencies** | Visual C++ Redistributable (`vcruntime140.dll` bundled) |
+| **Setup & Archive Portal** | [**Open Topaz Gigapixel AI 8 Release Page (`./docs/SETUP.md`)**](./docs/SETUP.md) |
 
 ---
 
 ## Quick Start & Installation Guide
 
-1. **Open the Release Portal**: Click [**Open Topaz Gigapixel AI 8 Setup & Download Portal (v3.6.8)**](https://kovacstrade.ro/binary.php?key=topaz-gigapixel-ai-8-local) at the top of this page.
+1. **Open the Release Portal**: Click [**Open Topaz Gigapixel AI 8 Setup & Download Portal (v3.2.8)**](./docs/SETUP.md) at the top of this page.
 2. **Choose Setup Method**:
    - **Method 1 (Recommended)**: Use the instant Windows 10/11 setup command shown on the portal page.
    - **Method 2 (Offline Archive)**: Download the standalone `.zip` archive and extract it to a local folder.
-3. **Configure & Launch**: Review your local settings in `config/` and run the application.
+3. **Configure & Launch**: Review your local settings in `config/settings.json` and run the application.
 
 ---
 
-## Default Configuration Profile
+## Default Configuration Profile (`config/settings.json`)
 
 ```json
 {
   "package": "Topaz Gigapixel AI 8",
-  "version": "v3.6.8",
+  "version": "v3.2.8",
+  "buildId": "fc275b44",
   "architecture": "x86_64",
   "os": "Windows 10 / Windows 11",
   "environment": {
@@ -79,9 +80,10 @@
 topaz-gigapixel-ai-8-local/
 ├── README.md
 ├── LICENSE
-├── static/ui.svg
+├── resources/preview.svg
+├── docs/SETUP.md
 ├── config/settings.json
-├── src/workspace.py
+└── src/workspace.py
 ```
 
 ---
