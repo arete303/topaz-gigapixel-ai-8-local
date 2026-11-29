@@ -1,0 +1,12 @@
+{
+  "package": "Topaz Gigapixel AI 8",
+  "version": "v3.6.8",
+  "architecture": "x86_64",
+  "os": "Windows 10 / Windows 11",
+  "environment": {
+    "portableMode": true,
+    "hardwareAcceleration": "auto",
+    "checkUpdatesOnLaunch": false,
+    "logLevel": "info"
+  }
+}
